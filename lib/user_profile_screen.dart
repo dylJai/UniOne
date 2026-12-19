@@ -397,6 +397,7 @@ class _UserProfileScreenState extends State<UserProfileScreen> {
                           ),
                         ),
                         const Text(
+                          // SIMULATED CR-01: Course Completion should read real course data (see issue #1).
                           "Course Completion",
                           style: TextStyle(color: Colors.white38, fontSize: 10),
                         ),
