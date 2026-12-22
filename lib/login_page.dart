@@ -27,7 +27,9 @@ class _LoginPageState extends State<LoginPage> {
     super.dispose();
   }
 
+
   Future<void> _handleLogin() async {
+    // SIMULATED CR-03: Validate email format locally before calling Firebase Auth.
     if (_emailController.text.trim().isEmpty ||
         _passwordController.text.trim().isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
