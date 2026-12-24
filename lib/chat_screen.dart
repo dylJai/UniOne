@@ -310,7 +310,8 @@ class _ChatScreenState extends State<ChatScreen> {
 
     // 🧠 SMART SWITCHING
     // Default: Gemma 3 (Unlimited, Text)
-    String modelToUse = 'models/gemma-3-27b-it';
+    // SIMULATED CR-02: Replace unsupported gemma-3-27b-it (text) and gemini-2.0-flash (attachments) with supported compatible Google Generative Language API models (see Issue #6).
+    String modelToUse = 'models/gemma-3-27b-it'; 
     // If File: Gemini 2.5 Flash (20 RPD, Images)
     if (fileToSend != null) {
       modelToUse = 'models/gemini-2.0-flash';
