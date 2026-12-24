@@ -33,6 +33,7 @@ class _TalkWithAiScreenState extends State<TalkWithAiScreen> {
   // History for context (so AI remembers what you said previously)
   final List<Map<String, String>> _history = [];
 
+  // SIMULATED CR-02: Replace unsupported gemma-3-27b-it voice prompt endpoint with a supported compatible model (see Issue #6).
   final String _modelEndpoint = 'models/gemma-3-27b-it';
 
   @override
