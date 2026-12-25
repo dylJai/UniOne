@@ -56,6 +56,12 @@ class _SetTargetScreenState extends State<SetTargetScreen> {
         .collection('semesters')
         .get();
 
+    /*
+    SIMULATED CR-04: Isolate credit-weighted CGPA calculation into a labelled helper
+    to decouple calculation logic from Firestore/screen code (see Issue #8).
+    double _calculateWeightedCgpa(double totalQualityPoints, int totalCredits) => 
+        totalCredits > 0 ? totalQualityPoints / totalCredits : 0.0;
+    */
     double totalQualityPoints = 0;
     int totalCredits = 0;
 
