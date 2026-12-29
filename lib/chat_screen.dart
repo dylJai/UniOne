@@ -430,7 +430,7 @@ class _ChatScreenState extends State<ChatScreen> {
     }
     _scrollToBottom();
   }
-
+// Test Comment Date:30/12/2026 Author: Syukrone
   void _scrollToBottom() {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (_scrollController.hasClients) {
